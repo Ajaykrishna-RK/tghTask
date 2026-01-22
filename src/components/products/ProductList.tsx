@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 
 import ProductCard from "./ProductCard";
 import { useProducts } from "../../hooks/useProducts";
+import Loading from "../loading/Loading";
 
 interface Props {
   search: string;
@@ -34,7 +35,7 @@ export default function ProductList({ search, sort }: Props) {
   }, [fetchNextPage, hasNextPage]);
 
   if (isLoading) {
-    return <p className="text-center mt-10">Loading products...</p>;
+    return <Loading />
   }
 
   if (isError) {
@@ -56,7 +57,7 @@ export default function ProductList({ search, sort }: Props) {
       </div>
 
       <div ref={observerRef} className="h-10 flex justify-center items-center">
-        {isFetchingNextPage && <p>Loading more...</p>}
+        {isFetchingNextPage && <Loading />}
       </div>
     </>
   );
