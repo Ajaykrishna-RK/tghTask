@@ -2,8 +2,6 @@ import { useInfiniteQuery, type InfiniteData } from "@tanstack/react-query";
 import type { ProductsResponse, Product, SortOption } from "../types/types";
 import { fetchProducts } from "../services/ProductService";
 
-
-
 interface Params {
     search: string;
     sort: SortOption;
