@@ -17,7 +17,7 @@ export default function ProductPage() {
 
   return (
     <div className="min-h-screen  bg-gray-50  p-2">
-      <div className="max-w-[1440px] p-6 mx-auto">
+      <div className="max-w-[1440px] p-3 sm:p-6 mx-auto">
         <h1 className="text-2xl font-bold mb-6">Products</h1>
 
         <div className="flex flex-col sm:flex-row gap-4 mb-6">
