@@ -3,10 +3,11 @@ import { useEffect, useRef } from "react";
 import ProductCard from "./ProductCard";
 import { useProducts } from "../../hooks/useProducts";
 import Loading from "../loading/Loading";
+import type { SortOption } from "../../types/types";
 
 interface Props {
   search: string;
-  sort: "" | "price" | "name";
+  sort: SortOption
 }
 
 export default function ProductList({ search, sort }: Props) {

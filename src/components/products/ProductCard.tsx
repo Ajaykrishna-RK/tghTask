@@ -11,6 +11,7 @@ export default function ProductCard({ product }: Props) {
       <img
         src={product.thumbnail}
         alt={product.title}
+        loading="lazy"
         className="h-48 w-full object-cover rounded-t-lg"
       />
       <div className="p-4">
