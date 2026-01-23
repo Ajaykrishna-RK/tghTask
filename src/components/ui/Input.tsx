@@ -18,7 +18,7 @@ export default function Input({
       )}
       <input
         {...props}
-        className={`border border-gray-400 rounded px-4 py-2 w-full focus:outline-none ${className}`}
+        className={`border border-gray-600/40 rounded px-4 py-2 w-full focus:outline-none ${className}`}
 
       />
     </div>

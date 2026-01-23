@@ -27,7 +27,7 @@ export default function Select<T extends string>({
 
       <select
         {...props}
-        className={`border rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 ${className}`}
+        className={`border rounded px-4 py-2 focus:outline-none border-gray-600/40 ${className}`}
       >
         {options.map((option) => (
           <option key={option.value} value={option.value}>

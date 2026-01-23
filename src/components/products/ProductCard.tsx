@@ -7,7 +7,7 @@ interface Props {
 
 export default function ProductCard({ product }: Props) {
   return (
-    <div className="rounded-lg border bg-white shadow-sm hover:shadow-md transition">
+    <div className="rounded-lg border-gray-200 border  bg-white shadow-sm hover:shadow-md transition">
       <img
         src={product.thumbnail}
         alt={product.title}
