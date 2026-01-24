@@ -12,7 +12,7 @@ export default function ProductCard({ product }: Props) {
         src={product.thumbnail}
         alt={product.title}
         loading="lazy"
-        className="h-48 w-full object-cover rounded-t-lg"
+        className="h-44 w-full object-cover rounded-t-lg"
       />
       <div className="p-4">
         <h3 className="font-semibold text-lg truncate">{product.title}</h3>
